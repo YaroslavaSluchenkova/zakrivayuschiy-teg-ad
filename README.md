@@ -4,7 +4,7 @@
 
 ## Ссылка на сайт
 
-https://ЛОГИН_GITHUB.github.io/zakrivayuschiy-teg-ad/
+https://YaroslavaSluchenkova.github.io/zakrivayuschiy-teg-ad/
 
 ## Что сделано
 
@@ -28,3 +28,6 @@ https://ЛОГИН_GITHUB.github.io/zakrivayuschiy-teg-ad/
 ## Технологии
 
 HTML5, CSS3 (Flexbox, `clamp()`, градиенты, фильтры, режимы смешивания, переходы, `@keyframes`), SVG, JavaScript (скрипт лайков из прекода).
+
+
+Репозиторий: https://github.com/YaroslavaSluchenkova/zakrivayuschiy-teg-ad
